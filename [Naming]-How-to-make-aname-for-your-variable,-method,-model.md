@@ -1,5 +1,5 @@
 ## Variables
-### The name of a variable is a **noun**. it should clearly describe, what this variable stores.
+### The name of a variable is a **_noun_**. it should clearly describe, what this variable stores.
 ❌ bad
 ```
 a
@@ -12,7 +12,7 @@ count
 title
 platform
 ```
-### If the variable is an array, the name should be in plural form
+### If the variable is an array, the name should be in _plural_ form
 ❌ bad
 ```
 const it = [1,2,3]
@@ -21,7 +21,7 @@ const it = [1,2,3]
 ```
 const numbers = [1,2,3]
 ```
-### If a variable contains React.Element, it should be capitalized
+### If a variable contains React.Element, it should be _capitalized_
 ❌ bad
 ```
 const card = ({title, description, image, platform}) => {
@@ -32,7 +32,7 @@ const Card = ({title, description, image, platform}) => {
 ```
 
 ## Methods, functions
-### The name of the function should start from a **verb**
+### The name of the function should start from a **_verb_**
 ❌ bad
 ```
 const result = (firstValue, secondValue, operator) => {}
@@ -41,7 +41,7 @@ const result = (firstValue, secondValue, operator) => {}
 ```
 const calculate = (firstValue, secondValue, operator) => {}
 ```
-### The method/function should execute **one** action. If you write a name `doThisAndDoThat`, split this into two parts `doThis` and `doThat`
+### The method/function should execute **_one_** action. If you write a name `doThisAndDoThat`, _split_ this into two parts `doThis` and `doThat`
 ❌ bad
 ```
 const filterAndSort = () => {}

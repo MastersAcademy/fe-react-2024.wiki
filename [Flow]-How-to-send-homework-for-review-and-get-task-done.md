@@ -1,4 +1,5 @@
-## Prerequisite:
+## Prerequisite. 
+This setup should be done during 1st task, so you can find the step-by-step procedure in the 1st task description
 ### You have two remote repositories connected to your local repository:
 - MA repository (origin) **<-- only for pulling some important updates from the mentors**
 
@@ -52,7 +53,8 @@ git push my --set-upstream origin task/01-setup
 `[Task-1] Vlad Yermolin - Project setup, About section.`
 
 8. Add the link to your deployed branch, or make sure, that GitHub added it
-![image](https://gist.github.com/assets/98031768/f0e5c40b-ff75-4c24-a458-569b6bfa3730)
+![image](https://github.com/MastersAcademy/fe-react-2024/assets/98031768/29359935-b146-4174-8c6d-42825d62284d)
+
 
 9. Copy the acceptance criteria from the issue to your PR description. This is the right moment to check, have you done everything? Go to the "Files changed" tab and check. This is exactly what your mentor will see. 
 

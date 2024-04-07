@@ -63,8 +63,8 @@ git push my --set-upstream origin task/01-setup
 
 ## How to fix the comments of your mentor
 
-10. When you receive an email about comments from your mentor, go to PR and check them all. If you understand, what you have to fix, you can react to the comment by 👍 or ❤️ emoji. If you don't get it, ask your question in the comment thread.
+11. When you receive an email about comments from your mentor, go to PR and check them all. If you understand, what you have to fix, you can react to the comment by 👍 or ❤️ emoji. If you don't get it, ask your question in the comment thread.
 
-11. In your local repo do your fixes, commit them, and push to your remote branch. They will appear in the PR automatically.
+12. In your local repo do your fixes, commit them, and push to your remote branch. They will appear in the PR automatically.
 
-12. Go to the "Files changed" tab and check, are all your fixes in place. If so, add the comment "fixed" to every mentor's comment. **Please don't resolve the comments, the mentor will do it on his own!**
+13. Go to the "Files changed" tab and check, are all your fixes in place. If so, add the comment "fixed" to every mentor's comment. **Please don't resolve the comments, the mentor will do it on his own!**

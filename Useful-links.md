@@ -1,6 +1,9 @@
 ## Program 
 https://docs.google.com/document/d/1QNa6MWpTKS3C2FVQjcAN9zEi0uEjnXBvfo0hsSvfvx4/edit?usp=sharing - The dates and lectures could be updated/changed in future.
 
+## Tasks descriptions
+https://github.com/MastersAcademy/fe-react-2024/issues
+
 ## Grades spreadsheet
 https://docs.google.com/spreadsheets/d/1W26Nx5NCOnMVV5x--XtJOm-sOiIiduCUbbDmIOje9oc/edit?usp=sharing
 

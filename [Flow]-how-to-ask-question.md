@@ -5,6 +5,7 @@ Your question should consist of these 3 parts:
 - What have you done right before this problem appeared? 
 - If this is a GIT-related problem, add the output of `git status` command and errors in your console.
 - If the problem relates to your code - add the link to it on your GitHub.
+- If the question relates to task, please add a link to GitHub issue and screen with AC 
 
 2. How did you search on Google and what did you find?
 

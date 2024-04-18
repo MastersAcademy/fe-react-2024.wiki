@@ -35,3 +35,19 @@ Examples of questions:
 
 💎 Brilliant
 > Почав писати питання, загуглив `stylelint Unexpected empty source   no-empty-source`, видалив пустий файл та закоммітив. 
+
+***
+
+❌ bad
+>  Треба зробить і мобільну і десктопну версію?
+
+
+✅ good
+> 1. Питання по [таску 1](https://github.com/MastersAcademy/fe-react-2024/issues/12). Потрібно зробить і мобільну і десктопну версію?
+> ```bash
+> AC 
+> ![image](https://github.com/MastersAcademy/fe-react-2024/assets/98031768/daed551d-8251-4ffa-9ac4-762df83243f0)
+
+
+💎 Brilliant
+> Почав писати питання, прочитав опис таска та АС. Все зрозумів, зекономив свій час та час менторів. 

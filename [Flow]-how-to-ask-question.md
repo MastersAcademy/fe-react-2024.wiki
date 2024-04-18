@@ -46,7 +46,7 @@ Examples of questions:
 > 1. Питання по [таску 1](https://github.com/MastersAcademy/fe-react-2024/issues/12). Потрібно зробить і мобільну і десктопну версію?
 > ```bash
 > AC 
-> ![image](https://github.com/MastersAcademy/fe-react-2024/assets/98031768/daed551d-8251-4ffa-9ac4-762df83243f0)
+![image](https://github.com/MastersAcademy/fe-react-2024/assets/98031768/daed551d-8251-4ffa-9ac4-762df83243f0)
 
 
 💎 Brilliant

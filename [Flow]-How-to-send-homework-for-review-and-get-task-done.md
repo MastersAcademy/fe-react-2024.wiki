@@ -15,7 +15,7 @@ origin  git@github.com:MastersAcademy/fe-course-basic-2023.git (push)
 ### Deploys in your remote repo is set up
 - Actions are enabled and deployment is set up from actions, not from the branch
 - Pattern `task/**` is added to git-hub-pages env
-- The rules for your `main` branch is set up
+- The rules for your `main` branch are set up
 
 ## How to start your work
 
@@ -68,3 +68,8 @@ git push my --set-upstream origin task/01-setup
 12. In your local repo do your fixes, commit them, and push to your remote branch. They will appear in the PR automatically.
 
 13. Go to the "Files changed" tab and check, are all your fixes in place. If so, add the comment "fixed" to every mentor's comment. **Please don't resolve the comments, the mentor will do it on his own!**
+
+14. Re-request a review from the mentor by clicking 
+![image](https://github.com/MastersAcademy/fe-react-2024/assets/98031768/05cfa3e7-c7a6-4a96-b69e-f568110e6aaa)
+
+15. In the end, when the mentor has approved your changes, you or the mentor merge them into the main branch. 
